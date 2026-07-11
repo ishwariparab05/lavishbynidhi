@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Lavish by Nidhi — Iconic Looks, Never Overdone | Bridal Artist Alibag</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        display: ['"Instrument Serif"', 'serif'],
+                        sans: ['Manrope', 'sans-serif'],
+                    },
+                    colors: {
+                        champagne: { DEFAULT: '#FDFBF7', 50: '#FFFEFB', 100: '#FDF8F0', 200: '#F7F1E8', 300: '#EFE5D3' },
+                        gold: { DEFAULT: '#C5A87D', light: '#D9C5A5', dark: '#A68B60', muted: '#E8D9BE' },
+                        charcoal: { DEFAULT: '#1A1A1C', 800: '#252529', 600: '#3A3A3E', 400: '#7A7A80' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        *{ -webkit-font-smoothing:antialiased; }
+        html{ scroll-behavior:smooth; scroll-padding-top:88px; }
+        body{ background:#FFFEFB; color:#1A1A1C; }
+        ::selection{ background:#C5A87D; color:white; }
+        /* Grain texture */
+        body::before{
+            content:""; position:fixed; inset:0; pointer-events:none; z-index:9999; opacity:.028;
+            background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        .serif-italic{ font-style:italic; }
+        .hero-ken{ animation: ken 18s ease-in-out infinite alternate; }
+        @keyframes ken { 0%{ transform:scale(1) } 100%{ transform:scale(1.08) } }
+        .line-draw{ height:1px; background:linear-gradient(90deg, transparent, #C5A87D 50%, transparent); transform-origin:center; }
+        .reveal{ opacity:0; transform:translateY(24px); transition: all 1s cubic-bezier(.16,1,.3,1); }
+        .reveal.in{ opacity:1; transform:none; }
+        .masonry{ column-count:1; column-gap:1.25rem; }
+        @media(min-width:768px){ .masonry{ column-count:2; } }
+        @media(min-width:1100px){ .masonry{ column-count:3; } }
+        .masonry-item{ break-inside:avoid; margin-bottom:1.25rem; }
+        .shimmer{ position:relative; overflow:hidden; }
+        .shimmer::after{
+            content:""; position:absolute; top:0; left:-100%; width:100%; height:100%;
+            background:linear-gradient(90deg, transparent, rgba(255,255,255,.25), transparent);
+            animation: shimmer 3.8s infinite;
+        }
+        @keyframes shimmer{ 100%{ left:150% } }
+        /* custom scrollbar */
+        ::-webkit-scrollbar{ width:6px; height:6px; }
+        ::-webkit-scrollbar-thumb{ background:#D9C5A5; border-radius:100px; }
+        input, select, textarea{ font-family:Manrope, sans-serif !important; }
+        .gold-focus:focus{ outline:none; border-color:#C5A87D !important; box-shadow:0 0 0 3px rgba(197,168,125,.15); }
+    </style>
+</head>
+<body class="font-sans selection:bg-gold selection:text-white">
+
+<!-- Top Bar -->
+<div class="w-full bg-charcoal text-champagne-100 text-[10px] tracking-[0.22em] uppercase py-[9px] px-4 flex justify-between items-center z-50 relative">
+    <div class="flex items-center gap-5">
+        <span class="hidden md:inline-flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold inline-block"></span> Now booking for 2026 Weddings</span>
+        <span class="inline-flex items-center gap-2">Awas • Alibag • Raigad • Mumbai</span>
+    </div>
+    <a href="https://wa.me/919876543210" class="hover:text-gold transition font-medium tracking-[0.18em] inline-flex items-center gap-1.5">WhatsApp Concierge <span class="text-[13px]">↗</span></a>
+</div>
+
+<!-- Navigation -->
+<header id="navbar" class="sticky top-0 z-40 bg-[rgba(255,254,251,0.84)] backdrop-blur-xl border-b border-black/[0.06] transition-all">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-10 h-[76px] flex items-center justify-between">
+        <a href="#" class="flex items-baseline gap-3">
+            <span class="font-display text-[30px] tracking-[0.08em] leading-none">LAVISH</span>
+            <span class="h-[18px] w-px bg-black/15 block"></span>
+            <span class="font-serif text-[12px] tracking-[0.22em] uppercase opacity-70 relative -top-[2px]">by Nidhi</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-10 text-[11px] tracking-[0.18em] uppercase font-medium">
+            <a href="#portfolio" class="hover:text-gold-dark transition">Portfolio</a>
+            <a href="#services" class="hover:text-gold-dark transition">Atelier</a>
+            <a href="#about" class="hover:text-gold-dark transition">Meet Nidhi</a>
+            <a href="#testimonials" class="hover:text-gold-dark transition">Reviews</a>
+        </nav>
+        <div class="flex items-center gap-3">
+            <a href="#booking" class="hidden md:inline-flex h-[42px] px-7 bg-charcoal text-white text-[11px] tracking-[0.16em] uppercase font-medium items-center justify-center hover:bg-black transition">Book Transformation</a>
+            <button id="mobileToggle" class="lg:hidden w-10 h-10 border border-black/10 grid place-items-center">
+                <span class="space-y-1.5"><i class="block w-5 h-px bg-charcoal"></i><i class="block w-5 h-px bg-charcoal"></i><i class="block w-3 h-px bg-charcoal ml-auto"></i></span>
+            </button>
+        </div>
+    </div>
+    <div id="mobileNav" class="lg:hidden hidden border-t border-black/10 bg-champagne-50 px-6 py-8 space-y-6 text-[13px] tracking-[0.14em] uppercase">
+        <a href="#portfolio" class="block">Portfolio</a>
+        <a href="#services" class="block">Atelier Menu</a>
+        <a href="#about" class="block">Meet Nidhi</a>
+        <a href="#testimonials" class="block">Journal & Reviews</a>
+        <a href="#booking" class="inline-flex mt-4 h-[48px] px-8 bg-charcoal text-white items-center">Book Transformation</a>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="relative w-full overflow-hidden bg-champagne-100">
+    <div class="max-w-[1440px] mx-auto grid lg:grid-cols-[1.05fr_0.95fr] min-h-[88vh]">
+        <!-- Left Content -->
+        <div class="relative px-6 lg:px-[56px] xl:px-[72px] pt-16 lg:pt-[96px] pb-16 flex flex-col justify-center">
+            <div class="reveal in">
+                <div class="inline-flex items-center gap-3 border border-gold/30 bg-white/70 backdrop-blur px-4 py-2 rounded-full">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#2DB16F] animate-pulse"></span>
+                    <span class="text-[10px] tracking-[0.18em] uppercase">Accepting 5 brides for Dec • Jan</span>
+                    <span class="w-px h-3 bg-black/10"></span>
+                    <span class="text-[10px] tracking-[0.12em] flex items-center gap-1"><span class="text-[#FFB400]">★</span> 5.0 (127)</span>
+                </div>
+                <h1 class="font-display text-[52px] md:text-[72px] lg:text-[84px] leading-[0.88] tracking-[-0.02em] mt-8">
+                    Iconic looks,<br/>
+                    <span class="font-serif serif-italic font-light text-gold-dark">never overdone.</span>
+                </h1>
+                <p class="max-w-[44ch] text-[15px] leading-[1.8] text-charcoal-600 mt-7 font-light">
+                    Bespoke bridal atelier by Nidhi — where soft glamour meets skin-like finish. For the bride who wants to feel elevated, not masked. Based in Alibag, traveling across Raigad & Mumbai.
+                </p>
+                <div class="flex flex-wrap gap-3 mt-10">
+                    <a href="#booking" class="shimmer h-[52px] px-8 bg-charcoal text-white text-[11px] tracking-[0.18em] uppercase font-medium inline-flex items-center gap-3 hover:bg-black transition group">
+                        Book Your Transformation
+                        <span class="w-6 h-6 rounded-full border border-white/20 grid place-items-center group-hover:bg-white group-hover:text-black transition">→</span>
+                    </a>
+                    <a href="#portfolio" class="h-[52px] px-8 border border-black/15 bg-white text-[11px] tracking-[0.18em] uppercase font-medium inline-flex items-center hover:border-black/30 transition">View Iconic Looks</a>
+                </div>
+
+                <div class="mt-14 md:mt-[72px] pt-8 border-t border-black/[0.06] grid grid-cols-3 gap-6 max-w-[420px]">
+                    <div>
+                        <div class="font-display text-[28px] leading-none">500+</div>
+                        <div class="mt-2 text-[10px] tracking-[0.14em] uppercase opacity-60 leading-[1.4]">Brides<br/>Transformed</div>
+                    </div>
+                    <div>
+                        <div class="font-display text-[28px] leading-none">6 yrs</div>
+                        <div class="mt-2 text-[10px] tracking-[0.14em] uppercase opacity-60 leading-[1.4]">Editorial<br/>Craft</div>
+                    </div>
+                    <div>
+                        <div class="font-display text-[28px] leading-none">100%</div>
+                        <div class="mt-2 text-[10px] tracking-[0.14em] uppercase opacity-60 leading-[1.4]">Skin-first<br/>Formula</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- floating quote -->
+            <div class="hidden xl:block absolute right-8 bottom-[108px] w-[200px] border-l border-gold/40 pl-5 py-2 reveal in" style="transition-delay:.2s">
+                <p class="font-serif italic text-[13px] leading-[1.5] text-charcoal-600">“She made me feel like the most elevated version of myself. Warm, calm, magic hands.”</p>
+                <p class="mt-2 text-[10px] tracking-[0.12em] uppercase opacity-50">— Sneha, Dec Bride</p>
+            </div>
+        </div>
+
+        <!-- Right Visual Carousel -->
+        <div class="relative min-h-[560px] lg:min-h-full overflow-hidden bg-[#EDE7DD]">
+            <div id="heroSlides" class="absolute inset-0">
+                <!-- Slide 1 -->
+                <div class="hero-slide absolute inset-0 transition-opacity duration-[1400ms]" data-index="0">
+                    <div class="absolute inset-0 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?w=900&auto=format&fit=crop&q=80" class="w-full h-full object-cover hero-ken" alt="Bridal look"/>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/5 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-8 flex justify-between items-end text-white">
+                        <div><p class="text-[10px] tracking-[0.22em] uppercase opacity-80">Look No. 07 — Signature Bridal</p><p class="font-display text-[22px] mt-1">Maharashtrian Nauvari + Soft Gold Eyes</p></div>
+                        <span class="text-[10px] tracking-[0.2em] uppercase border border-white/30 px-3 py-1.5 rounded-full">HD Finish</span>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-[1400ms]" data-index="1">
+                    <div class="absolute inset-0 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=900&auto=format&fit=crop&q=80" class="w-full h-full object-cover hero-ken" alt="Engagement look"/>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/5 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-8 flex justify-between items-end text-white">
+                        <div><p class="text-[10px] tracking-[0.22em] uppercase opacity-80">Look No. 14 — Engagement Edit</p><p class="font-display text-[22px] mt-1">Champagne Glow + Bronzed Lids</p></div>
+                        <span class="text-[10px] tracking-[0.2em] uppercase border border-white/30 px-3 py-1.5 rounded-full">Airbrush</span>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-[1400ms]" data-index="2">
+                    <div class="absolute inset-0 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=900&auto=format&fit=crop&q=80" class="w-full h-full object-cover hero-ken" alt="Party look"/>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/5 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-8 flex justify-between items-end text-white">
+                        <div><p class="text-[10px] tracking-[0.22em] uppercase opacity-80">Look No. 22 — Destination Wedding</p><p class="font-display text-[22px] mt-1">Sun-kissed Skin + Kohl Kohl</p></div>
+                        <span class="text-[10px] tracking-[0.2em] uppercase border border-white/30 px-3 py-1.5 rounded-full">Mumbai • Alibag</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="absolute top-8 right-8 flex items-center gap-2">
+                <button id="heroPrev" class="w-9 h-9 rounded-full bg-white/90 backdrop-blur grid place-items-center hover:bg-white transition">‹</button>
+                <button id="heroNext" class="w-9 h-9 rounded-full bg-white/90 backdrop-blur grid place-items-center hover:bg-white transition">›</button>
+            </div>
+            <div class="absolute top-8 left-8 hidden lg:flex items-center gap-2 bg-white/85 backdrop-blur px-3 py-2 rounded-full text-[10px] tracking-[0.16em] uppercase">
+                <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> Live Studio • Awas, Alibag
+            </div>
+            <div class="absolute bottom-8 left-1/2 -translate-x-1/2 lg:left-8 lg:translate-x-0 flex gap-1.5">
+                <button class="hero-dot w-8 h-1 bg-white rounded-full transition-all" data-dot="0"></button>
+                <button class="hero-dot w-1.5 h-1 bg-white/50 rounded-full transition-all" data-dot="1"></button>
+                <button class="hero-dot w-1.5 h-1 bg-white/50 rounded-full transition-all" data-dot="2"></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio" class="relative max-w-[1440px] mx-auto px-6 lg:px-10 py-[88px] lg:py-[120px]">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12">
+        <div class="reveal">
+            <p class="text-[11px] tracking-[0.26em] uppercase text-gold-dark font-medium">The Iconic Looks Gallery</p>
+            <h2 class="font-display text-[44px] lg:text-[64px] leading-[0.9] mt-4">Every face, <span class="font-serif serif-italic font-light">a signature story.</span></h2>
+        </div>
+        <div class="reveal lg:max-w-[36ch] text-[13.5px] leading-[1.75] text-charcoal-600 font-light">
+            Hand-picked transformations—no filters, no heavy baking. Just lit-from-within skin, soft sculpt, and eyes that speak. Filter by mood.
+        </div>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2 mb-10 reveal">
+        <button data-filter="all" class="filter-btn h-9 px-5 rounded-full bg-charcoal text-white text-[11px] tracking-[0.16em] uppercase font-medium">All Looks</button>
+        <button data-filter="bridal" class="filter-btn h-9 px-5 rounded-full border border-black/12 bg-white text-[11px] tracking-[0.16em] uppercase font-medium hover:border-black/30 transition">Bridal</button>
+        <button data-filter="engagement" class="filter-btn h-9 px-5 rounded-full border border-black/12 bg-white text-[11px] tracking-[0.16em] uppercase font-medium hover:border-black/30 transition">Engagement</button>
+        <button data-filter="party" class="filter-btn h-9 px-5 rounded-full border border-black/12 bg-white text-[11px] tracking-[0.16em] uppercase font-medium hover:border-black/30 transition">Party & Sangeet</button>
+        <button data-filter="editorial" class="filter-btn h-9 px-5 rounded-full border border-black/12 bg-white text-[11px] tracking-[0.16em] uppercase font-medium hover:border-black/30 transition">Editorial</button>
+        <div class="ml-auto hidden md:flex items-center gap-2 text-[11px] tracking-[0.14em] uppercase opacity-60"><span class="w-px h-4 bg-black/10 mr-2"></span> 127 transformations • Updated weekly</div>
+    </div>
+
+    <div class="masonry reveal" id="masonryGrid">
+        <!-- items injected via JS for filterability but static initial -->
+        <div class="masonry-item group relative overflow-hidden rounded-[2px] bg-champagne-200" data-cat="bridal">
+            <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?w=700&auto=format&fit=crop&q=80" class="w-full aspect-[4/5] object-cover group-hover:scale-[1.03] transition duration-700" alt=""/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition">
+                <div class="flex justify-between items-end text-white"><span class="font-display text-[18px]">Konkan Bride — Red Nauvari</span><span class="text-[10px] tracking-[0.16em] uppercase border border-white/30 px-2.5 py-1 rounded-full">Bridal</span></div>
+            </div>
+        </div>
+        <div class="masonry-item group relative overflow-hidden rounded-[2px] bg-champagne-200" data-cat="engagement">
+            <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=700&auto=format&fit=crop&q=80" class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition duration-700" alt=""/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition">
+                <div class="flex justify-between items-end text-white"><span class="font-display text-[18px]">Beach Engagement — Bronze</span><span class="text-[10px] tracking-[0.16em] uppercase border border-white/30 px-2.5 py-1 rounded-full">Engagement</span></div>
+            </div>
+        </div>
+        <div class="masonry-item group relative overflow-hidden rounded-[2px] bg-champagne-200" data-cat="party">
+            <img src="https://images.unsplash.com/photo-1487415662389-f2cc2f4a3b5f?w=700&auto=format&fit=crop&q=80" class="w-full aspect-[4/5.3] object-cover group-hover:scale-[1.03] transition duration-700" alt=""/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition">
+                <div class="flex justify-between items-end text-white"><span class="font-display text-[18px]">Sangeet Glam — Kohl & Glow</span><span class="text-[10px] tracking-[0.16em] uppercase border border-white/30 px-2.5 py-1 rounded-full">Party</span></div>
+            </div>
+        </div>
+        <div class="masonry-item group relative overflow-hidden rounded-[2px] bg-champagne-200" data-cat="editorial">
+            <img src="https://images.unsplash.com/photo-1519697125084-78d5a26f6c58?w=700&auto=format&fit=crop&q=80" class="w-full aspect-[4/4.6] object-cover group-hover:scale-[1.03] transition duration-700" alt=""/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition">
+                <div class="flex justify-between items-end text-white"><span class="font-display text-[18px]">Editorial — No-Makeup Makeup</span><span class="text-[10px] tracking-[0.16em] uppercase border border-white/30 px-2.5 py-1 rounded-full">Editorial</span></div>
+            </div>
+        </div>
+        <div class="masonry-item group relative overflow-hidden rounded-[2px] bg-champagne-200" data-cat="bridal">
+            <img src="https://images.unsplash.com/photo-1585487000160-6ebcf0149657?w=700&auto=format&fit=crop&q=80" class="w-full aspect-[3/4.2] object-cover group-hover:scale-[1.03] transition duration-700" alt=""/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition">
+                <div class="flex justify-between items-end text-white"><span class="font-display text-[18px]">Raigad Royal — Temple Look</span><span class="text-[10px] tracking-[0.16em] uppercase border border-white/30 px-2.5 py-1 rounded-full">Bridal</span></div>
+            </div>
+        </div>
+        <div class="masonry-item group relative overflow-hidden rounded-[2px] bg-champagne-200" data-cat="bridal engagement">
+            <img src="https://images.unsplash.com/photo-1590156535749-276742a9ea3f?w=700&auto=format&fit=crop&q=80" class="w-full aspect-[4/5.5] object-cover group-hover:scale-[1.03] transition duration-700" alt=""/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/0 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition">
+                <div class="flex justify-between items-end text-white"><span class="font-display text-[18px]">Minimal Bride — Pink Lace</span><span class="text-[10px] tracking-[0.16em] uppercase border border-white/30 px-2.5 py-1 rounded-full">Bridal</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-14 flex justify-center reveal">
+        <a href="#" id="viewFullPortfolio" class="group inline-flex items-center gap-6 border border-black/15 px-8 h-[52px] bg-white hover:border-black/30 transition">
+            <span class="text-[11px] tracking-[0.18em] uppercase font-medium">View Full Portfolio on Instagram</span>
+            <span class="w-7 h-7 rounded-full bg-charcoal text-white grid place-items-center group-hover:bg-black transition">↗</span>
+        </a>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="bg-champagne-100 border-y border-black/[0.06] relative">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-10 py-[88px] lg:py-[112px] grid lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-20">
+        <div class="reveal">
+            <p class="text-[11px] tracking-[0.28em] uppercase text-gold-dark font-medium">The Atelier Menu</p>
+            <h2 class="font-display text-[42px] lg:text-[56px] leading-[0.9] mt-5">Rituals crafted<br/><span class="font-serif serif-italic font-light">for your skin, not trends.</span></h2>
+            <div class="mt-8 flex gap-2">
+                <button data-tab="bridal" class="tab-btn active h-10 px-6 rounded-full bg-charcoal text-white text-[11px] tracking-[0.16em] uppercase">Bridal Atelier</button>
+                <button data-tab="salon" class="tab-btn h-10 px-6 rounded-full border border-black/15 bg-white text-[11px] tracking-[0.16em] uppercase hover:border-black/30">Salon Rituals</button>
+            </div>
+            <div class="mt-10 p-6 bg-white border border-black/[0.06] rounded-[2px]">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-champagne-200 grid place-items-center">✦</div>
+                    <div class="text-[12px] leading-[1.5]"><span class="font-semibold">Travel Atelier</span><br/><span class="opacity-60">On-location for Alibag • Raigad • Pen • Mumbai. Kit sanitized, single-use lashes.</span></div>
+                </div>
+            </div>
+            <div class="mt-8 hidden lg:block">
+                <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=600&auto=format&fit=crop&q=80" class="w-full aspect-[4/3] object-cover rounded-[2px]" alt="Makeup tools"/>
+                <p class="mt-3 text-[10px] tracking-[0.16em] uppercase opacity-60">100% cruelty-free • Premium skin-prep • HD & Airbrush</p>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <!-- Bridal Tab -->
+            <div id="tab-bridal" class="tab-panel space-y-2">
+                <!-- accordion item -->
+                <div class="acc-item bg-white border border-black/[0.06] rounded-[2px] overflow-hidden open">
+                    <button class="acc-trigger w-full flex justify-between items-center text-left p-6 lg:p-7">
+                        <div class="flex gap-4 items-start">
+                            <span class="font-display text-[13px] tracking-[0.1em] opacity-40 mt-1">01</span>
+                            <div>
+                                <h3 class="font-display text-[20px] lg:text-[22px] leading-[1.1]">Signature Bridal — Iconic, Never Overdone</h3>
+                                <p class="mt-2 text-[12.5px] leading-[1.6] text-charcoal-400 max-w-[48ch]">Our most requested. Skin-visible, sweat-proof, photo-proof for 12+ hrs. Includes trial, draping consult & kit.</p>
+                            </div>
+                        </div>
+                        <span class="ml-4 w-8 h-8 rounded-full border border-black/10 grid place-items-center text-[14px] acc-icon">−</span>
+                    </button>
+                    <div class="acc-content px-6 lg:px-7 pb-7 pt-0 grid md:grid-cols-[1fr_auto] gap-6">
+                        <ul class="space-y-2.5 text-[12.5px] leading-[1.6]">
+                            <li class="flex gap-2.5"><span class="text-gold">•</span> 120-min skin prep ritual + lymphatic massage</li>
+                            <li class="flex gap-2.5"><span class="text-gold">•</span> HD or Airbrush base, false lashes, lens-safe</li>
+                            <li class="flex gap-2.5"><span class="text-gold">•</span> Hairstyle, saree/lehenha draping, dupatta setting</li>
+                            <li class="flex gap-2.5"><span class="text-gold">•</span> Touch-up kit to carry & on-call support till vidai</li>
+                        </ul>
+                        <div class="text-right md:text-left">
+                            <div class="text-[11px] tracking-[0.14em] uppercase opacity-60">Starting from</div>
+                            <div class="font-display text-[28px] leading-none mt-1">₹18,500</div>
+                            <a href="#booking" class="mt-4 inline-flex h-9 px-5 bg-charcoal text-white text-[10px] tracking-[0.16em] uppercase items-center">Reserve Date</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="acc-item bg-white border border-black/[0.06] rounded-[2px] overflow-hidden">
+                    <button class="acc-trigger w-full flex justify-between items-center text-left p-6 lg:p-7">
+                        <div class="flex gap-4 items-start">
+                            <span class="font-display text-[13px] tracking-[0.1em] opacity-40 mt-1">02</span>
+                            <div>
+                                <h3 class="font-display text-[20px] lg:text-[22px] leading-[1.1]">Engagement & Shagun Edit</h3>
+                                <p class="mt-2 text-[12.5px] leading-[1.6] text-charcoal-400 max-w-[48ch]">Soft romantic glam for roka, engagement, mehendi bridesmaids.</p>
+                            </div>
+                        </div>
+                        <span class="ml-4 w-8 h-8 rounded-full border border-black/10 grid place-items-center text-[14px] acc-icon">+</span>
+                    </button>
+                    <div class="acc-content hidden px-6 lg:px-7 pb-7 pt-0 grid md:grid-cols-[1fr_auto] gap-6">
+                        <ul class="space-y-2.5 text-[12.5px] leading-[1.6]">
+                            <li class="flex gap-2.5"><span class="text-gold">•</span> Glowy base, bronzed eyes, flutter lashes</li>
+                            <li class="flex gap-2.5"><span class="text-gold">•</span> Hair + simple draping included</li>
+                        </ul>
+                        <div><div class="text-[11px] tracking-[0.14em] uppercase opacity-60">From</div><div class="font-display text-[28px]">₹8,500</div></div>
+                    </div>
+                </div>
+
+                <div class="acc-item bg-white border border-black/[0.06] rounded-[2px] overflow-hidden">
+                    <button class="acc-trigger w-full flex justify-between items-center text-left p-6 lg:p-7">
+                        <div class="flex gap-4 items-start">
+                            <span class="font-display text-[13px] tracking-[0.1em] opacity-40 mt-1">03</span>
+                            <div>
+                                <h3 class="font-display text-[20px] lg:text-[22px] leading-[1.1]">Destination Wedding Atelier</h3>
+                                <p class="mt-2 text-[12.5px] leading-[1.6] text-charcoal-400 max-w-[48ch]">Travel-friendly, humidity-proof artistry across Konkan coast & Mumbai.</p>
+                            </div>
+                        </div>
+                        <span class="ml-4 w-8 h-8 rounded-full border border-black/10 grid place-items-center text-[14px] acc-icon">+</span>
+                    </button>
+                    <div class="acc-content hidden px-6 lg:px-7 pb-7 pt-0 grid md:grid-cols-[1fr_auto] gap-6">
+                        <ul class="space-y-2.5 text-[12.5px] leading-[1.6]"><li>Stay & travel at actuals. Early morning call-times included.</li></ul>
+                        <div><div class="text-[11px] tracking-[0.14em] uppercase opacity-60">From</div><div class="font-display text-[28px]">₹28,000</div></div>
+                    </div>
+                </div>
+
+                <div class="acc-item bg-white border border-black/[0.06] rounded-[2px] overflow-hidden">
+                    <button class="acc-trigger w-full flex justify-between items-center text-left p-6 lg:p-7">
+                        <div class="flex gap-4 items-start">
+                            <span class="font-display text-[13px] tracking-[0.1em] opacity-40 mt-1">04</span>
+                            <div>
+                                <h3 class="font-display text-[20px] lg:text-[22px] leading-[1.1]">Saree Draping Studio — Nauvari to Modern</h3>
+                                <p class="mt-2 text-[12.5px] leading-[1.6] text-charcoal-400 max-w-[48ch]">Maharashtrian Nauvari, Bengali, Gujarati, Lehenga dupatta & pre-pleating.</p>
+                            </div>
+                        </div>
+                        <span class="ml-4 w-8 h-8 rounded-full border border-black/10 grid place-items-center text-[14px] acc-icon">+</span>
+                    </button>
+                    <div class="acc-content hidden px-6 lg:px-7 pb-7"><p class="text-[12.5px] text-charcoal-400">15 styles, 30 mins each. Bridal bookings get complimentary draping trial.</p></div>
+                </div>
+            </div>
+
+            <!-- Salon Tab -->
+            <div id="tab-salon" class="tab-panel hidden space-y-2">
+                <div class="acc-item bg-white border border-black/[0.06] rounded-[2px] open">
+                    <button class="acc-trigger w-full flex justify-between items-center text-left p-6 lg:p-7">
+                        <div class="flex gap-4"><span class="font-display text-[13px] opacity-40 mt-1">01</span><h3 class="font-display text-[20px]">Hair Treatments — Keratin & Rituals</h3></div>
+                        <span class="w-8 h-8 rounded-full border border-black/10 grid place-items-center acc-icon">−</span>
+                    </button>
+                    <div class="acc-content px-6 lg:px-7 pb-7 grid grid-cols-1 md:grid-cols-2 gap-4 text-[12.5px]">
+                        <div class="flex justify-between border-b border-dashed border-black/10 py-2"><span>Keratin Shield (72 wash)</span><span class="font-medium">₹4,500</span></div>
+                        <div class="flex justify-between border-b border-dashed border-black/10 py-2"><span>Highlights + Gloss</span><span class="font-medium">₹3,200</span></div>
+                        <div class="flex justify-between border-b border-dashed border-black/10 py-2"><span>Scalp Spa + Repair</span><span class="font-medium">₹1,200</span></div>
+                        <div class="flex justify-between border-b border-dashed border-black/10 py-2"><span>Bride Hair Trial</span><span class="font-medium">Complimentary</span></div>
+                    </div>
+                </div>
+                <div class="acc-item bg-white border border-black/[0.06] rounded-[2px]">
+                    <button class="acc-trigger w-full flex justify-between items-center text-left p-6 lg:p-7">
+                        <div class="flex gap-4"><span class="font-display text-[13px] opacity-40 mt-1">02</span><h3 class="font-display text-[20px]">Spa, Facials, Nail Atelier</h3></div>
+                        <span class="w-8 h-8 rounded-full border border-black/10 grid place-items-center acc-icon">+</span>
+                    </button>
+                    <div class="acc-content hidden px-6 lg:px-7 pb-7 text-[12.5px] leading-[1.7] text-charcoal-400">O3+, Hydra Glow, Kanpeki facials. Gel extensions, bridal nail art. Waxing, threading with warm welcome & hygienic disposables.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking -->
+<section id="booking" class="max-w-[1440px] mx-auto px-6 lg:px-10 py-[88px] lg:py-[120px]">
+    <div class="grid lg:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-16 items-start">
+        <div class="reveal">
+            <p class="text-[11px] tracking-[0.28em] uppercase text-gold-dark font-medium">Seamless Booking</p>
+            <h2 class="font-display text-[44px] lg:text-[60px] leading-[0.92] mt-4">Reserve your<br/><span class="font-serif serif-italic font-light">calm, glow hour.</span></h2>
+            <p class="mt-6 text-[14px] leading-[1.8] text-charcoal-600 font-light max-w-[48ch]">Under 3 clicks. Choose your ritual, date, and we confirm within 2 hours on WhatsApp. No advance spam — only care.</p>
+
+            <div class="mt-10 bg-white border border-black/[0.07] rounded-[4px] p-7 lg:p-9 shadow-[0_20px_60px_rgba(0,0,0,0.04)] relative overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-gold/0 via-gold to-gold/0"></div>
+                <form id="bookingForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-5">
+                        <label class="block"><span class="text-[10px] tracking-[0.18em] uppercase opacity-70">Your Name *</span><input required type="text" placeholder="e.g. Sneha Patil" class="mt-2 w-full h-12 px-4 border border-black/12 bg-champagne-50 gold-focus rounded-[2px] text-[14px]"/></label>
+                        <label class="block"><span class="text-[10px] tracking-[0.18em] uppercase opacity-70">WhatsApp Number *</span><input required type="tel" placeholder="+91 98..." class="mt-2 w-full h-12 px-4 border border-black/12 bg-champagne-50 gold-focus rounded-[2px] text-[14px]"/></label>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-5">
+                        <label class="block"><span class="text-[10px] tracking-[0.18em] uppercase opacity-70">Service Interest *</span>
+                            <select required class="mt-2 w-full h-12 px-4 border border-black/12 bg-champagne-50 gold-focus rounded-[2px] text-[14px]">
+                                <option value="">Select Ritual</option>
+                                <option>Signature Bridal (HD/Airbrush)</option>
+                                <option>Engagement / Shagun Edit</option>
+                                <option>Destination Wedding</option>
+                                <option>Party Makeup + Hair + Draping</option>
+                                <option>Saree Draping Only</option>
+                                <option>Hair: Keratin / Highlights / Spa</option>
+                                <option>Facial / Spa / Nails</option>
+                            </select>
+                        </label>
+                        <label class="block"><span class="text-[10px] tracking-[0.18em] uppercase opacity-70">Event / Appointment Date *</span><input required type="date" class="mt-2 w-full h-12 px-4 border border-black/12 bg-champagne-50 gold-focus rounded-[2px] text-[14px]"/></label>
+                    </div>
+
+                    <div>
+                        <span class="text-[10px] tracking-[0.18em] uppercase opacity-70">Preferred Time</span>
+                        <div id="timeSlots" class="mt-3 grid grid-cols-3 md:grid-cols-6 gap-2">
+                            <button type="button" data-time="09:00" class="time-pill h-10 border border-black/12 rounded-full text-[12px] tracking-[0.04em] hover:border-charcoal transition">09:00 AM</button>
+                            <button type="button" data-time="10:30" class="time-pill h-10 border border-black/12 rounded-full text-[12px] tracking-[0.04em] hover:border-charcoal transition">10:30 AM</button>
+                            <button type="button" data-time="12:00" class="time-pill h-10 border border-black/12 rounded-full text-[12px] tracking-[0.04em] hover:border-charcoal transition">12:00 PM</button>
+                            <button type="button" data-time="02:00" class="time-pill h-10 border border-black/12 rounded-full text-[12px] tracking-[0.04em] hover:border-charcoal transition">02:00 PM</button>
+                            <button type="button" data-time="04:00" class="time-pill h-10 border border-black/12 rounded-full text-[12px] tracking-[0.04em] hover:border-charcoal transition">04:00 PM</button>
+                            <button type="button" data-time="06:00" class="time-pill h-10 border border-black/12 rounded-full text-[12px] tracking-[0.04em] hover:border-charcoal transition">06:00 PM</button>
+                        </div>
+                    </div>
+
+                    <label class="block"><span class="text-[10px] tracking-[0.18em] uppercase opacity-70">A little about your vision (optional)</span><textarea rows="3" placeholder="Skin type, outfit color, venue... anything that helps Nidhi prepare your bespoke look." class="mt-2 w-full px-4 py-3 border border-black/12 bg-champagne-50 gold-focus rounded-[2px] text-[14px] resize-none"></textarea></label>
+
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <button type="submit" class="shimmer h-[50px] px-8 bg-charcoal text-white text-[11px] tracking-[0.18em] uppercase font-medium inline-flex items-center gap-2 hover:bg-black transition">Confirm Booking →</button>
+                        <a href="https://wa.me/919876543210?text=Hi%20Nidhi!%20I%20want%20to%20book%20my%20bridal%20trial%20at%20Lavish." target="_blank" class="h-[50px] px-8 border border-gold/40 bg-white text-[11px] tracking-[0.18em] uppercase font-medium inline-flex items-center gap-2 hover:border-gold transition"><span class="w-4 h-4 rounded-full bg-[#25D366] grid place-items-center text-white text-[10px]">W</span> Quick WhatsApp</a>
+                    </div>
+                    <p class="text-[11px] leading-[1.6] opacity-50 font-light">By confirming, you agree to receive a WhatsApp confirmation. No marketing spam. Advance of ₹3000 locks date (adjustable).</p>
+                </form>
+
+                <!-- Success state -->
+                <div id="bookingSuccess" class="hidden absolute inset-0 bg-white/95 backdrop-blur grid place-items-center p-10 text-center">
+                    <div class="max-w-[36ch]">
+                        <div class="w-14 h-14 rounded-full bg-champagne-200 mx-auto grid place-items-center text-[22px]">✓</div>
+                        <h3 class="font-display text-[28px] mt-5">You’re on our calm list.</h3>
+                        <p class="mt-3 text-[13px] leading-[1.7] opacity-70">Nidhi will personally confirm on WhatsApp within 2 hours. Meanwhile, breathe — your glow day is held.</p>
+                        <button onclick="document.getElementById('bookingSuccess').classList.add('hidden')" class="mt-8 h-10 px-6 border border-black/15 text-[11px] tracking-[0.16em] uppercase">Make another booking</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal lg:sticky lg:top-[108px]">
+            <div class="relative bg-charcoal text-champagne-100 rounded-[4px] overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1526045478515-99145907023c?w=800&auto=format&fit=crop&q=80" class="absolute inset-0 w-full h-full object-cover opacity-40" alt=""/>
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/60 to-charcoal/20"></div>
+                <div class="relative p-8 lg:p-10">
+                    <p class="text-[10px] tracking-[0.22em] uppercase opacity-60">Why brides trust Lavish</p>
+                    <h3 class="font-display text-[30px] leading-[1] mt-4 max-w-[18ch]">Warm greeting,<br/>relaxing studio,<br/><span class="font-serif italic font-light text-gold-light">stunning, skin-like results.</span></h3>
+                    <div class="mt-10 space-y-5 text-[12.5px] leading-[1.7] font-light">
+                        <div class="flex gap-3"><span class="text-gold">✦</span> <span>Trial included for every bridal booking — no rush, 2.5 hrs, coffee on us.</span></div>
+                        <div class="flex gap-3"><span class="text-gold">✦</span> <span>Hygienic, single-client studio at Awas. Calm, no chaos, only you.</span></div>
+                        <div class="flex gap-3"><span class="text-gold">✦</span> <span>Bridge to photographer: understands light, never overdone in HD photos.</span></div>
+                    </div>
+                    <div class="mt-10 grid grid-cols-2 gap-3">
+                        <div class="bg-white/10 backdrop-blur border border-white/10 p-4 rounded-[2px]">
+                            <div class="text-[10px] tracking-[0.16em] uppercase opacity-60">Avg. Trial Rating</div>
+                            <div class="font-display text-[22px] mt-1">4.9 / 5 ★</div>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur border border-white/10 p-4 rounded-[2px]">
+                            <div class="text-[10px] tracking-[0.16em] uppercase opacity-60">Last Minute?</div>
+                            <div class="font-display text-[22px] mt-1">48h Response</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 grid grid-cols-2 gap-4">
+                <a href="tel:+919876543210" class="h-[58px] bg-white border border-black/10 flex items-center justify-center gap-2 text-[11px] tracking-[0.16em] uppercase hover:border-black/20 transition"><span class="opacity-50">Call</span> +91 98765 43210</a>
+                <a href="https://maps.google.com/?q=Awas,Alibag" target="_blank" class="h-[58px] bg-champagne-200 border border-gold/20 flex items-center justify-center gap-2 text-[11px] tracking-[0.16em] uppercase hover:border-gold/40 transition">Get Directions ↗</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials" class="bg-white border-y border-black/[0.06]">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-10 py-[84px] lg:py-[104px]">
+        <div class="flex flex-col lg:flex-row gap-12 items-start">
+            <div class="lg:w-[34%] reveal">
+                <div class="inline-flex items-center gap-2 border border-gold/20 bg-champagne-50 px-3 py-1.5 rounded-full text-[10px] tracking-[0.16em] uppercase">
+                    <span class="text-[#FFB400]">★★★★★</span> 5.0 on Google • 127 reviews
+                </div>
+                <h2 class="font-display text-[42px] leading-[0.92] mt-6">Real brides.<br/><span class="font-serif serif-italic font-light">Relaxing, glowing stories.</span></h2>
+                <div class="mt-8 flex gap-2">
+                    <button id="tPrev" class="w-10 h-10 rounded-full border border-black/15 grid place-items-center hover:border-black/30">‹</button>
+                    <button id="tNext" class="w-10 h-10 rounded-full border border-black/15 grid place-items-center hover:border-black/30">›</button>
+                </div>
+                <div class="mt-10 flex items-center gap-2 text-[10px] tracking-[0.16em] uppercase opacity-60"><span class="w-8 h-px bg-black/20"></span> Swipe • Auto rotates</div>
+            </div>
+            <div class="lg:w-[66%] overflow-hidden reveal">
+                <div id="testTrack" class="flex transition-transform duration-700 ease-[cubic-bezier(.16,1,.3,1)] will-change-transform">
+                    <!-- Card -->
+                    <div class="test-card min-w-full md:min-w-[50%] pr-6">
+                        <div class="bg-champagne-50 border border-black/[0.06] p-7 lg:p-8 rounded-[4px] h-full flex flex-col">
+                            <div class="flex justify-between items-start"><span class="text-[#FFB400] text-[14px]">★★★★★</span><span class="text-[10px] tracking-[0.16em] uppercase opacity-50">Bridal • Jan 2024</span></div>
+                            <p class="font-serif italic text-[17px] leading-[1.6] mt-5">“From the warm greeting to the stunning results — Nidhi is so professional. I wanted ‘me but better’ and that is exactly what I got. My photos still feel timeless.”</p>
+                            <div class="mt-auto pt-8 flex items-center gap-3"><img src="https://i.pravatar.cc/100?img=32" class="w-9 h-9 rounded-full object-cover"/><div><div class="text-[13px] font-medium">Aditi D.</div><div class="text-[10px] tracking-[0.14em] uppercase opacity-60">Maharashtrian Bride, Alibag</div></div></div>
+                        </div>
+                    </div>
+                    <div class="test-card min-w-full md:min-w-[50%] pr-6">
+                        <div class="bg-champagne-50 border border-black/[0.06] p-7 lg:p-8 rounded-[4px] h-full flex flex-col">
+                            <div class="flex justify-between items-start"><span class="text-[#FFB400] text-[14px]">★★★★★</span><span class="text-[10px] tracking-[0.16em] uppercase opacity-50">Engagement</span></div>
+                            <p class="font-serif italic text-[17px] leading-[1.6] mt-5">“Relaxing atmosphere, calm music, no rushing. She listened to what suits my face. Skin looked like skin, not cakey at all. Everyone asked for her number.”</p>
+                            <div class="mt-auto pt-8 flex items-center gap-3"><img src="https://i.pravatar.cc/100?img=26" class="w-9 h-9 rounded-full object-cover"/><div><div class="text-[13px] font-medium">Sneha R.</div><div class="text-[10px] tracking-[0.14em] uppercase opacity-60">Engagement, Pen</div></div></div>
+                        </div>
+                    </div>
+                    <div class="test-card min-w-full md:min-w-[50%] pr-6">
+                        <div class="bg-champagne-50 border border-black/[0.06] p-7 lg:p-8 rounded-[4px] h-full flex flex-col">
+                            <div class="flex justify-between items-start"><span class="text-[#FFB400] text-[14px]">★★★★★</span><span class="text-[10px] tracking-[0.16em] uppercase opacity-50">Destination</span></div>
+                            <p class="font-serif italic text-[17px] leading-[1.6] mt-5">“Travelled to my venue in Mumbai at 5am with same warm energy. Dupatta stayed till late night. Professional, punctual, pure talent.”</p>
+                            <div class="mt-auto pt-8 flex items-center gap-3"><img src="https://i.pravatar.cc/100?img=45" class="w-9 h-9 rounded-full object-cover"/><div><div class="text-[13px] font-medium">Pooja M.</div><div class="text-[10px] tracking-[0.14em] uppercase opacity-60">Beach Wedding, Mandwa</div></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8 flex gap-1.5">
+                    <div class="t-dot w-6 h-1 bg-charcoal rounded-full"></div>
+                    <div class="t-dot w-1.5 h-1 bg-black/20 rounded-full"></div>
+                    <div class="t-dot w-1.5 h-1 bg-black/20 rounded-full"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Meet Nidhi -->
+<section id="about" class="max-w-[1440px] mx-auto px-6 lg:px-10 py-[88px] lg:py-[128px]">
+    <div class="grid lg:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-24 items-center">
+        <div class="relative reveal">
+            <div class="relative aspect-[4/4.9] overflow-hidden bg-champagne-200 rounded-[2px]">
+                <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=800&auto=format&fit=crop&q=80" class="w-full h-full object-cover" alt="Nidhi"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6 bg-white/92 backdrop-blur p-5 rounded-[2px] border border-white/50 flex justify-between items-center">
+                    <div><p class="font-display text-[18px]">Nidhi K.</p><p class="text-[10px] tracking-[0.18em] uppercase opacity-60">Founder • HMUA • Drapist</p></div>
+                    <div class="text-right"><p class="text-[10px] tracking-[0.16em] uppercase opacity-50">Travels to</p><p class="text-[11px] tracking-[0.12em] font-medium">ALIBAG • RAIGAD • MUMBAI</p></div>
+                </div>
+            </div>
+            <div class="absolute -top-8 -left-8 w-24 h-24 border border-gold/30 rounded-full hidden lg:grid place-items-center"><span class="w-20 h-20 border border-dashed border-gold/30 rounded-full grid place-items-center text-[10px] tracking-[0.16em] uppercase rotate-[-18deg]">Est. 2019</span></div>
+        </div>
+        <div class="reveal">
+            <p class="text-[11px] tracking-[0.28em] uppercase text-gold-dark font-medium">Meet Nidhi</p>
+            <h2 class="font-display text-[44px] lg:text-[56px] leading-[0.92] mt-4">Beauty that whispers,<br/><span class="font-serif serif-italic font-light">not shouts.</span></h2>
+            <div class="mt-8 space-y-5 text-[14.5px] leading-[1.85] text-charcoal-600 font-light">
+                <p>Hi, I’m Nidhi — your calm in the wedding chaos. I started Lavish from a little room in Awas, Alibag, believing that bridal makeup should feel like skincare, not stage paint.</p>
+                <p>My philosophy is simple: <span class="font-medium text-charcoal">Iconic looks, never overdone.</span> Soft sculpted skin that breathes, eyes that stay you, and a drape that holds till your last dance. I prep more than I paint — that’s the secret behind that lit-from-within, photo-proof glow.</p>
+                <p>I’m travel-friendly across Alibag, Raigad, Pen, Mandwa, and South Mumbai. Early calls don’t scare me — your muhurat is my sunrise.</p>
+            </div>
+            <div class="mt-10 grid grid-cols-3 gap-6 pt-8 border-t border-black/[0.06]">
+                <div><div class="font-display text-[26px]">MAC • HUDA</div><div class="text-[10px] tracking-[0.14em] uppercase opacity-60 mt-1">Kit Loved</div></div>
+                <div><div class="font-display text-[26px]">2024 Best</div><div class="text-[10px] tracking-[0.14em] uppercase opacity-60 mt-1">Alibag MUA Award</div></div>
+                <div><div class="font-display text-[26px]">Vegan</div><div class="text-[10px] tracking-[0.14em] uppercase opacity-60 mt-1">Cruelty Free</div></div>
+            </div>
+            <div class="mt-10 flex gap-3">
+                <a href="#booking" class="h-[48px] px-7 bg-charcoal text-white text-[11px] tracking-[0.16em] uppercase inline-flex items-center hover:bg-black transition">Book Trial with Nidhi</a>
+                <a href="https://instagram.com" class="h-[48px] px-7 border border-black/15 bg-white text-[11px] tracking-[0.16em] uppercase inline-flex items-center hover:border-black/30">Follow @lavishbynidhi</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Footer -->
+<footer id="contact" class="bg-charcoal text-champagne-100 relative overflow-hidden">
+    <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-gold/40 to-transparent"></div>
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-10 py-[72px] lg:py-[88px] grid lg:grid-cols-[1.1fr_0.9fr] gap-10">
+        <div>
+            <div class="flex items-baseline gap-3">
+                <span class="font-display text-[34px] tracking-[0.08em]">LAVISH</span>
+                <span class="h-[20px] w-px bg-white/15 block"></span>
+                <span class="font-serif text-[13px] tracking-[0.22em] uppercase opacity-70">by Nidhi</span>
+            </div>
+            <p class="mt-6 text-[13.5px] leading-[1.8] font-light opacity-80 max-w-[48ch]">Bespoke bridal atelier in Awas, Alibag. Skin-first makeup, Nauvari expertise, calm studio rituals. Your story, elevated — never masked.</p>
+
+            <div class="mt-10 grid md:grid-cols-2 gap-8">
+                <div>
+                    <p class="text-[10px] tracking-[0.22em] uppercase opacity-50">Studio Address</p>
+                    <p class="mt-3 text-[13px] leading-[1.6]">Lavish Beauty & Makeup Salon,<br/>Awas Village, Near Awas Jetty Road,<br/>Alibag, Raigad — 402203<br/><span class="opacity-60">Travel: Alibag • Raigad • Pen • Mumbai</span></p>
+                </div>
+                <div>
+                    <p class="text-[10px] tracking-[0.22em] uppercase opacity-50">Concierge</p>
+                    <div class="mt-3 space-y-2 text-[13px]">
+                        <a href="tel:+919876543210" class="block hover:text-gold-light transition">+91 98765 43210</a>
+                        <a href="mailto:hello@lavishbynidhi.in" class="block hover:text-gold-light transition">hello@lavishbynidhi.in</a>
+                        <a href="https://wa.me/919876543210" class="inline-flex mt-2 h-9 px-4 bg-white text-charcoal text-[11px] tracking-[0.14em] uppercase items-center hover:bg-champagne-200 transition">WhatsApp Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 flex gap-3 text-[11px] tracking-[0.16em] uppercase">
+                <a href="#" class="w-10 h-10 rounded-full border border-white/15 grid place-items-center hover:bg-white hover:text-charcoal transition">IG</a>
+                <a href="#" class="w-10 h-10 rounded-full border border-white/15 grid place-items-center hover:bg-white hover:text-charcoal transition">FB</a>
+                <a href="#" class="w-10 h-10 rounded-full border border-white/15 grid place-items-center hover:bg-white hover:text-charcoal transition">YT</a>
+                <span class="ml-3 inline-flex items-center text-[10px] opacity-50">© 2026 Lavish by Nidhi • lavishbynidhi.in</span>
+            </div>
+        </div>
+
+        <div class="relative">
+            <div class="rounded-[4px] overflow-hidden border border-white/10 bg-white/5 backdrop-blur h-[340px] lg:h-[420px] relative">
+                <iframe title="Map Awas Alibag" class="absolute inset-0 w-full h-full opacity-85" style="filter:grayscale(1) invert(0.92) contrast(1.2);" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=72.82%2C18.58%2C72.92%2C18.68&layer=mapnik&marker=18.63%2C72.87"></iframe>
+                <div class="absolute left-4 bottom-4 bg-white text-charcoal px-4 py-3 rounded-[2px] shadow-lg flex gap-3 items-center">
+                    <span class="w-8 h-8 rounded-full bg-charcoal text-white grid place-items-center text-[12px]">◍</span>
+                    <div class="text-[11px] leading-[1.4]"><span class="font-semibold tracking-[0.06em]">LAVISH STUDIO</span><br/><span class="opacity-60 tracking-[0.04em]">Awas, Alibag — Open 9AM–8PM</span></div>
+                </div>
+            </div>
+            <div class="mt-4 grid grid-cols-3 gap-3 text-[10px] tracking-[0.16em] uppercase">
+                <div class="h-[52px] bg-white/[0.06] border border-white/10 grid place-items-center"><span class="opacity-60">5.0 ★ Rated</span></div>
+                <div class="h-[52px] bg-white/[0.06] border border-white/10 grid place-items-center"><span class="opacity-60">Hygienic Studio</span></div>
+                <div class="h-[52px] bg-white/[0.06] border border-white/10 grid place-items-center"><span class="opacity-60">Single-Client Only</span></div>
+            </div>
+        </div>
+    </div>
+    <div class="border-t border-white/10 py-5 px-6 lg:px-10 text-[10px] tracking-[0.18em] uppercase opacity-40 flex flex-col md:flex-row gap-3 justify-between max-w-[1440px] mx-auto">
+        <span>Designed for iconic, never-overdone brides • Built mobile-first • Fast & Calm checkout</span>
+        <span class="flex gap-5"><a href="#" class="hover:opacity-100">Privacy</a><a href="#" class="hover:opacity-100">Terms</a><a href="#" class="hover:opacity-100">Cancellation</a></span>
+    </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/919876543210?text=Hi%20Nidhi%2C%20I%E2%80%99d%20love%20to%20know%20about%20Bridal%20Bookings!" target="_blank" class="fixed bottom-6 right-6 z-40 w-[54px] h-[54px] rounded-full bg-[#25D366] text-white grid place-items-center shadow-[0_8px_24px_rgba(37,211,102,0.35)] hover:scale-105 transition">
+    <span class="text-[22px]">✦</span>
+</a>
+
+<div id="toast" class="fixed left-1/2 -translate-x-1/2 bottom-8 bg-charcoal text-white px-5 py-3 rounded-full text-[12px] tracking-[0.08em] opacity-0 pointer-events-none transition-all z-50">Link copied • Instagram: @lavishbynidhi</div>
+
+<script>
+    // Mobile nav
+    const mToggle = document.getElementById('mobileToggle');
+    const mNav = document.getElementById('mobileNav');
+    mToggle.addEventListener('click', ()=> mNav.classList.toggle('hidden'));
+
+    // Hero Slider
+    let heroIdx = 0;
+    const slides = document.querySelectorAll('.hero-slide');
+    const dots = document.querySelectorAll('.hero-dot');
+    function showHero(n){
+        heroIdx = (n+slides.length)%slides.length;
+        slides.forEach((s,i)=> s.style.opacity = i===heroIdx ? '1' : '0');
+        dots.forEach((d,i)=>{ d.classList.toggle('w-8', i===heroIdx); d.classList.toggle('bg-white', i===heroIdx); d.classList.toggle('w-1.5', i!==heroIdx); d.classList.toggle('bg-white/50', i!==heroIdx); });
+    }
+    document.getElementById('heroNext').addEventListener('click', ()=> showHero(heroIdx+1));
+    document.getElementById('heroPrev').addEventListener('click', ()=> showHero(heroIdx-1));
+    dots.forEach(d=> d.addEventListener('click', e=> showHero(+e.target.dataset.dot)));
+    setInterval(()=> showHero(heroIdx+1), 5200);
+
+    // Portfolio filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('.masonry-item');
+    filterBtns.forEach(btn=>{
+        btn.addEventListener('click', ()=>{
+            filterBtns.forEach(b=>{ b.classList.remove('bg-charcoal','text-white'); b.classList.add('bg-white','border','border-black/12'); });
+            btn.classList.add('bg-charcoal','text-white'); btn.classList.remove('bg-white','border','border-black/12');
+            const f = btn.dataset.filter;
+            items.forEach(it=>{
+                const cats = it.dataset.cat;
+                const show = f==='all' || cats.includes(f);
+                it.style.display = show ? '' : 'none';
+                it.style.opacity = show ? '1' : '0';
+            });
+        });
+    });
+
+    // Services Tabs
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    tabBtns.forEach(b=>{
+        b.addEventListener('click', ()=>{
+            tabBtns.forEach(x=> x.classList.remove('active','bg-charcoal','text-white'));
+            tabBtns.forEach(x=>{ x.classList.add('border','border-black/15','bg-white'); });
+            b.classList.add('active','bg-charcoal','text-white'); b.classList.remove('border','bg-white');
+            document.querySelectorAll('.tab-panel').forEach(p=> p.classList.add('hidden'));
+            document.getElementById('tab-'+b.dataset.tab).classList.remove('hidden');
+        });
+    });
+
+    // Accordion
+    document.querySelectorAll('.acc-trigger').forEach(trig=>{
+        trig.addEventListener('click', ()=>{
+            const item = trig.closest('.acc-item');
+            const cont = item.querySelector('.acc-content');
+            const isOpen = !cont.classList.contains('hidden');
+            // close all in same panel
+            item.closest('.tab-panel').querySelectorAll('.acc-item').forEach(i=>{
+                i.querySelector('.acc-content').classList.add('hidden');
+                i.querySelector('.acc-icon').textContent = '+';
+                i.classList.remove('open');
+            });
+            if(!isOpen){
+                cont.classList.remove('hidden');
+                item.querySelector('.acc-icon').textContent = '−';
+                item.classList.add('open');
+            }
+        });
+    });
+
+    // Time slots
+    let selectedTime = null;
+    document.querySelectorAll('.time-pill').forEach(btn=>{
+        btn.addEventListener('click', ()=>{
+            document.querySelectorAll('.time-pill').forEach(b=>{ b.classList.remove('bg-charcoal','text-white','border-charcoal'); b.classList.add('border-black/12'); });
+            btn.classList.add('bg-charcoal','text-white','border-charcoal'); btn.classList.remove('border-black/12');
+            selectedTime = btn.dataset.time;
+        });
+    });
+
+    // Testimonials carousel
+    let tIndex = 0;
+    const track = document.getElementById('testTrack');
+    const tDots = document.querySelectorAll('.t-dot');
+    function updateTest(){
+        const cardW = track.querySelector('.test-card').offsetWidth;
+        track.style.transform = `translateX(-${tIndex*cardW}px)`;
+        tDots.forEach((d,i)=>{ d.classList.toggle('w-6', i===tIndex); d.classList.toggle('bg-charcoal', i===tIndex); d.classList.toggle('w-1.5', i!==tIndex); d.classList.toggle('bg-black/20', i!==tIndex); });
+    }
+    document.getElementById('tNext').addEventListener('click', ()=>{ tIndex = (tIndex+1)%3; updateTest(); });
+    document.getElementById('tPrev').addEventListener('click', ()=>{ tIndex = (tIndex-1+3)%3; updateTest(); });
+    // auto
+    setInterval(()=>{ tIndex = (tIndex+1)%3; updateTest(); }, 5600);
+    window.addEventListener('resize', updateTest);
+
+    // Reveal on scroll
+    const observer = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el=> observer.observe(el));
+
+    // Booking form submit
+    const form = document.getElementById('bookingForm');
+    const success = document.getElementById('bookingSuccess');
+    form.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        if(!selectedTime){
+            const first = document.querySelector('.time-pill');
+            first.classList.add('ring-2','ring-gold'); setTimeout(()=> first.classList.remove('ring-2','ring-gold'), 1200);
+        }
+        // Simulate CRM capture
+        const data = Object.fromEntries(new FormData(form).entries());
+        console.log('CRM Capture', {...data, time:selectedTime, source:'lavishbynidhi.in landing'});
+        success.classList.remove('hidden');
+        form.reset();
+        selectedTime=null;
+        document.querySelectorAll('.time-pill').forEach(b=>{ b.classList.remove('bg-charcoal','text-white','border-charcoal'); b.classList.add('border-black/12'); });
+    });
+
+    // View full portfolio toast
+    document.getElementById('viewFullPortfolio').addEventListener('click',(e)=>{
+        e.preventDefault();
+        const toast = document.getElementById('toast');
+        toast.style.opacity='1'; toast.style.transform='translate(-50%, 0)';
+        setTimeout(()=>{ toast.style.opacity='0'; toast.style.transform='translate(-50%, 12px)'; }, 2400);
+        // open instagram
+        window.open('https://instagram.com','_blank');
+    });
+
+    // Nav shadow on scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', ()=>{
+        if(window.scrollY>20) navbar.classList.add('shadow-[0_6px_30px_rgba(0,0,0,0.06)]');
+        else navbar.classList.remove('shadow-[0_6px_30px_rgba(0,0,0,0.06)]');
+    });
+
+    // Close mobile on link click
+    document.querySelectorAll('#mobileNav a').forEach(a=> a.addEventListener('click',()=> mNav.classList.add('hidden')));
+</script>
+</body>
+</html>
